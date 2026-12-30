@@ -1,0 +1,39 @@
+PATCH 100 — Changed / added files
+
+Added:
+- backend/policy_updates.py
+- backend/data/active_policy.json
+- backend/data/policy_versions/V2/*
+- backend/data/policy_versions/V3/*
+- backend/data/policy_versions/V4/*
+- backend/data/policy_versions/invalid_V3/*
+- backend/tests/test_live_policy_updates.py
+- backend/tests/test_extension_workflow_guards.py
+- frontend/offline.js
+- frontend/service-worker.js
+- PATCH_100_HACKFUSION_EXTENSIONS_AUDIT_AND_COMPLETION.md
+- PATCH_100_CHANGED_FILES.txt
+
+Updated:
+- backend/agentic.py
+- backend/main.py
+- backend/requirements.txt
+- frontend/app.js
+- frontend/index.html
+- frontend/styles.css
+- HACKFUSION_REQUIREMENT_COVERAGE.md
+- PATCH_96_DEPARTMENT_DEPENDENCIES_HANDOFF_LOOPS.md
+- PATCH_97_FIELD_EVIDENCE_AND_CITIZEN_FEEDBACK.md
+- PATCH_98_RECURRING_COMPLAINT_HOTSPOT_ANALYTICS.md
+- PATCH_99_TWO_LEVEL_ESCALATION.md
+- README.md
+
+Key integrations:
+- Live V1→V2→V3→V4 policy and schema update manager.
+- Policy validation, invalid fixture rejection, policy test corpus runner, open-case preview, original-date SLA recalculation, missing-field follow-ups.
+- Untrusted complaint prompt handling and identity-safe trace output.
+- Linked-task completion guard and Supervisor hand-off loop responsibility.
+- Field evidence SHA-256/perceptual similarity, GPS/time review and optional Gemini before/after comparison.
+- IndexedDB offline draft/retry flow and automatic 48-hour silent-citizen reminders.
+- Same-day duplicate clustering, multi-date recurrence, analytics filters and hotspot map.
+- Existing Duty Officer→Supervisor→Human Intervention escalation timeline and simulated clock demo.

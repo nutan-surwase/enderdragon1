@@ -1,0 +1,1 @@
+No screenshot image files were present in the uploaded Patch102 ZIP. Add actual application screenshots here; none have been fabricated.

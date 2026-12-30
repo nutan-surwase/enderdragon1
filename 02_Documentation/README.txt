@@ -1,0 +1,1 @@
+Project README, requirement coverage, progress report, production transition plan, and patch records are retained under Patch_History. A separate Project Overview PDF and Architecture Diagram file were not present in the uploaded ZIP.
